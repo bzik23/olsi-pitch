@@ -404,6 +404,12 @@ function olsi_seo_current() {
   return null;
 }
 add_filter('pre_get_document_title', function ($title) {
+  // A manual Yoast SEO title on the page wins (so titles are managed in Yoast / REST).
+  // olsi_seo_map() is only the fallback for pages with no Yoast title set.
+  if (is_singular() && $title !== '') {
+    $yt = get_post_meta(get_queried_object_id(), '_yoast_wpseo_title', true);
+    if (is_string($yt) && trim($yt) !== '') return $title;
+  }
   $s = olsi_seo_current();
   return $s ? $s['t'] : $title;
 }, 20);

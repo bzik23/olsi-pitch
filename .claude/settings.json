@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python _wp/seo_meta.py:*)",
+      "Bash(PYTHONUTF8=1 python _wp/seo_meta.py:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git pull:*)",
+      "Bash(git fetch:*)"
+    ]
+  }
+}

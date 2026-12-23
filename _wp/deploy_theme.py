@@ -16,7 +16,7 @@ import json, base64, urllib.request, urllib.error, io, os, hashlib
 
 SITE = "https://www.olsi.co.il"
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from wp_auth import USER, APPPW  # local-only, gitignored (see _wp/wp_auth.py)
+from olsi_auth import USER, APPPW  # wp_auth.py (Ziv) or env OLSI_WP_USER/OLSI_WP_APPPW (see CLAUDE.md)
 _AUTH = "Basic " + base64.b64encode(("%s:%s" % (USER, APPPW)).encode()).decode()
 DIST = os.path.join(os.path.dirname(__file__), "dist", "olsi-systems")
 

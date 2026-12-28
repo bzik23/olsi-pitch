@@ -105,23 +105,30 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
 .mods input:checked+span{background:var(--color-on-dark);border-color:var(--color-on-dark);color:var(--color-ink)}
 .mods label:hover span{border-color:var(--color-on-dark)}
 .mods input:focus-visible+span{outline:3px solid var(--color-saffron);outline-offset:3px}
-.flds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);margin-top:var(--space-4)}
-.field input{width:100%;height:54px;border-radius:var(--r-1);border:2px solid transparent;background:var(--color-paper);color:var(--color-ink);padding:0 var(--space-4);font-size:1.05rem;font-weight:500;direction:rtl;text-align:right;unicode-bidi:plaintext}
-.field input::placeholder{color:var(--color-body);opacity:.85;direction:rtl;text-align:right}
-.field input:focus-visible{outline:3px solid var(--color-saffron);outline-offset:2px}
-.field.bad input{border-color:var(--color-err)}
-.err{display:none;color:var(--color-err);font-size:.92rem;font-weight:600;margin-top:var(--space-1)} .bad .err{display:block}
-.ask .btn--go{width:100%;margin-top:var(--space-2);font-size:1.22rem}
-.lead__consent{margin-top:var(--space-3)}
-.cta-check{display:flex;align-items:flex-start;gap:var(--space-2);font-size:.9rem;line-height:1.5;color:var(--color-soft);cursor:pointer}
+.ask .btn--go{width:100%;margin-top:var(--space-5)}
+.btn--dk{background:var(--color-petrol);color:var(--color-on-dark)} .btn--dk:hover{background:var(--color-petrol-2)} .btn--dk:disabled{background:var(--color-petrol-3);cursor:progress}
+.ct{background:var(--color-saffron);color:var(--color-ink);padding-block:clamp(56px,7vw,108px);scroll-margin-top:0}
+.ct__g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(var(--space-5),3.4vw,56px);align-items:center}
+.ct h2+p{font-size:clamp(1.15rem,1rem + .6vw,1.45rem);margin-top:var(--space-4)}
+.ct__o{font-weight:700;margin-top:var(--space-6)} .ct__a{display:flex;flex-wrap:wrap;gap:var(--space-3);margin-top:var(--space-2)}
+.ct__c{background:var(--color-paper);border-radius:var(--r-3);padding:clamp(var(--space-5),3vw,var(--space-7));box-shadow:0 30px 60px -34px var(--color-ink)}
+.flds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5) var(--space-4)}
+.field label{display:block;font-weight:700;color:var(--color-ink);margin-bottom:var(--space-2)} .field small{font-weight:400;font-size:.92rem;color:var(--color-body)}
+.field input{width:100%;height:60px;border-radius:var(--r-1);border:2px solid var(--color-line);background:var(--color-sheet);color:var(--color-ink);padding:0 var(--space-4);font-size:1.15rem;font-weight:500;direction:rtl;text-align:right;unicode-bidi:plaintext;transition:border-color .16s ease}
+.field input:hover{border-color:var(--color-petrol-3)} .field input:focus-visible{border-color:var(--color-petrol);outline:3px solid var(--color-saffron);outline-offset:1px}
+.field.bad input{border-color:var(--color-bad)}
+.err{display:none;color:var(--color-bad);font-size:.95rem;font-weight:600;margin-top:var(--space-1)} .bad .err{display:block}
+.pick{margin-top:var(--space-4);font-size:.98rem}
+.ct .btn--dk{width:100%;min-height:64px;margin-top:var(--space-5);font-size:1.3rem}
+.lead__consent{margin-top:var(--space-4)}
+.cta-check{display:flex;align-items:flex-start;gap:var(--space-2);font-size:.95rem;line-height:1.5;cursor:pointer}
 .cta-check input{position:absolute;opacity:0;width:1px;height:1px}
-.cta-check__box{flex:none;width:22px;height:22px;border-radius:5px;border:2px solid var(--color-soft);display:grid;place-items:center}
-.cta-check__box::after{content:"";width:11px;height:6px;border-left:2.5px solid var(--color-ink);border-bottom:2.5px solid var(--color-ink);transform:translateY(-1px) rotate(-45deg);opacity:0}
-.cta-check input:checked+.cta-check__box{background:var(--color-saffron);border-color:var(--color-saffron)} .cta-check input:checked+.cta-check__box::after{opacity:1}
-.cta-check input:focus-visible+.cta-check__box{outline:3px solid var(--color-saffron);outline-offset:3px}
-.cta-check a{color:var(--color-on-dark)}
-.ffail{display:none;color:var(--color-err);font-weight:600;margin-top:var(--space-2)}
-.done{display:none;font-size:1.5rem;font-weight:700;margin-top:var(--space-5)} form.sent{display:none} form.sent+.done{display:block}
+.cta-check__box{flex:none;width:24px;height:24px;border-radius:5px;border:2px solid var(--color-petrol-3);display:grid;place-items:center}
+.cta-check__box::after{content:"";width:12px;height:6px;border-left:2.5px solid var(--color-on-dark);border-bottom:2.5px solid var(--color-on-dark);transform:translateY(-1px) rotate(-45deg);opacity:0}
+.cta-check input:checked+.cta-check__box{background:var(--color-petrol);border-color:var(--color-petrol)} .cta-check input:checked+.cta-check__box::after{opacity:1}
+.cta-check input:focus-visible+.cta-check__box{outline:3px solid var(--color-saffron-2);outline-offset:3px}
+.ffail{display:none;color:var(--color-bad);font-weight:600;margin-top:var(--space-2)}
+.done{display:none;font-size:1.6rem;font-weight:700;color:var(--color-ink)} form.sent{display:none} form.sent+.done{display:block}
 
 
 .sys{background:var(--color-petrol-2);border-radius:var(--r-3);padding:clamp(var(--space-3),1.5vw,22px)}
@@ -241,7 +248,7 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
 .js .sticky.hide{transform:translateY(110%);visibility:hidden}
 
 @media(max-width:1020px){
-  .log__s{position:static} .hero{min-height:0} .hero__g,.bld__g,.rl__g,.log__g,.old__h,.pn,.also,.yrs__g,.end__g{grid-template-columns:minmax(0,1fr)}
+  .log__s{position:static} .hero{min-height:0} .hero__g,.bld__g,.ct__g,.rl__g,.log__g,.old__h,.pn,.also,.yrs__g,.end__g{grid-template-columns:minmax(0,1fr)}
   .hero__g{padding-bottom:var(--space-7)} .st{padding-inline:4%} .tabs{margin-top:var(--space-7)}
   .lg{grid-template-columns:repeat(3,minmax(0,1fr))}
   .sticky{display:flex} .end{padding-bottom:96px}}
@@ -251,7 +258,7 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
   .hero h1{font-size:2.55rem} .hero__s{line-height:1.45} .hero__a .btn{flex:1 1 100%}
   .tabs{flex-wrap:nowrap;gap:0} .tabs button{padding-inline:var(--space-2);font-size:.92rem;white-space:nowrap} .pn{padding:var(--space-5) var(--space-4) var(--space-4)}
   .mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px} .mods span{padding-inline:var(--space-2);justify-content:center;gap:5px}
-  .flds{grid-template-columns:minmax(0,1fr);margin-top:var(--space-3)} .field input{height:50px}
+  .flds{grid-template-columns:minmax(0,1fr);gap:var(--space-4)} .field input{height:56px} .ct__a .btn{flex:1 1 0;padding-inline:var(--space-3)}
   .tile{min-height:158px} .tile__c{padding:var(--space-3)} .tile li{font-size:.84rem}
   .cmp{aspect-ratio:4/5} .cmp>img{object-position:right top} .cmp table{font-size:.72rem} .cmp .x{display:none}
   .log__s{position:static} .rec dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)} .rec dl div{padding:var(--space-3)} .rl__t button{grid-template-columns:5.4em minmax(0,1fr);padding-inline:var(--space-3)}
@@ -275,12 +282,19 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
 </main></div>
 
 <section class="bld"><div class="w bld__g"><div><h2>כל העסק שלכם, במקום אחד</h2>
-  <div class="ask" id="form" data-pl="form"><form id="lpForm" data-endpoint="" novalidate>
-    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="sr">
-    <fieldset class="biz"><legend>איזה עסק יש לכם?</legend><div class="mods"><label><input type="radio" name="biz" value="מפעל"><span>מפעל</span></label><label><input type="radio" name="biz" value="חנות"><span>חנות</span></label><label><input type="radio" name="biz" value="שירות ושטח"><span>שירות ושטח</span></label><label><input type="radio" name="biz" value="יבוא והפצה"><span>יבוא והפצה</span></label><label><input type="radio" name="biz" value="משרד"><span>משרד</span></label><label><input type="radio" name="biz" value="אחר"><span>אחר</span></label></div></fieldset>
+  <div class="ask" id="bld"><fieldset class="biz"><legend>איזה עסק יש לכם?</legend><div class="mods"><label><input type="radio" name="biz" value="מפעל"><span>מפעל</span></label><label><input type="radio" name="biz" value="חנות"><span>חנות</span></label><label><input type="radio" name="biz" value="שירות ושטח"><span>שירות ושטח</span></label><label><input type="radio" name="biz" value="יבוא והפצה"><span>יבוא והפצה</span></label><label><input type="radio" name="biz" value="משרד"><span>משרד</span></label><label><input type="radio" name="biz" value="אחר"><span>אחר</span></label></div></fieldset>
     <fieldset><legend>מה לרכז במערכת?</legend><div class="mods"><label><input type="checkbox" id="sales" value="מכירות" checked><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>מכירות</span></label><label><input type="checkbox" id="cust" value="לקוחות" checked><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>לקוחות</span></label><label><input type="checkbox" id="stock" value="מלאי" checked><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>מלאי</span></label><label><input type="checkbox" id="supp" value="ספקים"><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>ספקים</span></label><label><input type="checkbox" id="ship" value="משלוחים" checked><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>משלוחים</span></label><label><input type="checkbox" id="cost" value="עלויות"><span><svg class="y" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>עלויות</span></label></div></fieldset>
-    <div class="flds"><div class="field"><label class="sr" for="nm">שם מלא</label><input id="nm" name="name_" type="text" autocomplete="name" placeholder="שם מלא *" required aria-required="true"><span class="err">נא למלא שם מלא</span></div><div class="field"><label class="sr" for="co">שם העסק</label><input id="co" name="company_" type="text" autocomplete="organization" placeholder="שם העסק *" required aria-required="true"><span class="err">נא למלא את שם העסק</span></div><div class="field"><label class="sr" for="ph">טלפון</label><input id="ph" name="phone_" type="tel" autocomplete="tel" placeholder="טלפון *" required aria-required="true"><span class="err">מספר טלפון לא תקין</span></div></div>
-    <button class="btn btn--go" type="submit">לשיחת אפיון ללא עלות</button>
+    <a class="btn btn--go" href="#form">רוצים מערכת כזו? דברו איתנו</a></div></div>
+  <div class="sys" role="region" aria-label="הדמיה של המערכת לפי הבחירה שלכם"><div class="sys__h"><b id="sysT">המערכת שלכם</b><span id="sysN" aria-live="polite">4 מודולים במערכת אחת</span></div>
+    <div class="sys__g"><div class="tile" id="t-sales"><div class="tile__e">מכירות</div><div class="tile__c"><h3>מכירות</h3><svg viewBox="0 0 240 100" preserveAspectRatio="none" role="img" aria-label="תרשים מכירות לדוגמה לפי חודשים"><rect x="3" y="60" width="28" height="38" rx="4" fill="var(--color-petrol-3)"/><rect x="44" y="46" width="28" height="52" rx="4" fill="var(--color-petrol-3)"/><rect x="85" y="53" width="28" height="45" rx="4" fill="var(--color-petrol-3)"/><rect x="126" y="34" width="28" height="64" rx="4" fill="var(--color-petrol-3)"/><rect x="167" y="27" width="28" height="71" rx="4" fill="var(--color-petrol-3)"/><rect x="208" y="6" width="28" height="92" rx="4" fill="var(--color-saffron-2)"/></svg></div></div><div class="tile" id="t-cust"><div class="tile__e">לקוחות</div><div class="tile__c"><h3>לקוחות</h3><ul><li><b>פנייה חדשה</b><span>לחזור היום</span></li><li><b>הצעת מחיר</b><span>נשלחה</span></li><li><b>לקוח קבוע</b><span>הזמין שוב</span></li></ul></div></div><div class="tile" id="t-stock"><div class="tile__e">מלאי</div><div class="tile__c"><h3>מלאי</h3><ul><li><b>מוצר א</b><span class="lv "><i style="width:82%"></i></span></li><li><b>מוצר ב</b><span class="lv "><i style="width:56%"></i></span></li><li><b>מוצר ג</b><span class="lv low"><i style="width:16%"></i></span></li></ul></div></div><div class="tile off" id="t-supp"><div class="tile__e">ספקים</div><div class="tile__c"><h3>ספקים</h3><ul><li><b>הזמנת רכש</b><span>אושרה</span></li><li><b>חומר גלם</b><span>בדרך</span></li><li><b>חשבון ספק</b><span>לתשלום</span></li></ul></div></div><div class="tile" id="t-ship"><div class="tile__e">משלוחים</div><div class="tile__c"><h3>משלוחים</h3><ul><li><b>משלוח ראשון</b><span>נמסר</span></li><li><b>משלוח שני</b><span>אצל הנהג</span></li><li><b>משלוח שלישי</b><span>באריזה</span></li></ul></div></div><div class="tile off" id="t-cost"><div class="tile__e">עלויות</div><div class="tile__c"><h3>עלויות</h3><ul><li><b>חומרים</b><span>לפי הזמנה</span></li><li><b>שעות עבודה</b><span>לפי פרויקט</span></li><li><b>רווח</b><span>מחושב לבד</span></li></ul></div></div></div><p class="sys__n">הדמיה להמחשה בלבד.</p></div></div></section>
+
+<section class="ct" id="form" data-pl="form"><div class="w ct__g"><div><h2>ספרו לנו על העסק, ונחזור אליכם</h2><p>שיחת אפיון ללא עלות וללא התחייבות.</p>
+  <p class="ct__o">מעדיפים לדבר עכשיו?</p><div class="ct__a"><a class="btn btn--ln" href="tel:098820511"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 21A13.5 13.5 0 013 8.5 3.5 3.5 0 016.5 5h1.7a1 1 0 011 .8l.8 3a1 1 0 01-.3 1L8.3 11a11 11 0 004.7 4.7l1.2-1.4a1 1 0 011-.3l3 .8a1 1 0 01.8 1v1.7A3.5 3.5 0 0115.5 21z"/></svg>09-8820511</a><a class="btn btn--ln" href="#form" data-wa="ODkzNDM1NTA1Mjc5" data-wa-text="היי, הגעתי מהעמוד של פיתוח תוכנה לעסקים ואשמח לפרטים"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 18.1a8.1 8.1 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.1 8.1 0 1112 20.1zm4.5-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4 5 5 0 002.3.5 2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>וואטסאפ</a></div></div>
+  <div class="ct__c"><form id="lpForm" data-endpoint="" novalidate>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="sr">
+    <div class="flds"><div class="field"><label for="nm">שם מלא <span aria-hidden="true">*</span></label><input id="nm" name="name_" type="text" autocomplete="name" required aria-required="true"><span class="err">נא למלא שם מלא</span></div><div class="field"><label for="ph">טלפון לחזרה <span aria-hidden="true">*</span></label><input id="ph" name="phone_" type="tel" autocomplete="tel" required aria-required="true"><span class="err">מספר טלפון לא תקין</span></div><div class="field"><label for="em">מייל <span aria-hidden="true">*</span></label><input id="em" name="email_" type="email" autocomplete="email" required aria-required="true"><span class="err">כתובת מייל לא תקינה</span></div><div class="field"><label for="co">שם העסק <small>(לא חובה)</small></label><input id="co" name="company_" type="text" autocomplete="organization"></div></div>
+    <p class="pick" id="pick" hidden></p>
+    <button class="btn btn--dk" type="submit">שלחו ונחזור אליכם</button>
     <p class="ffail">השליחה נכשלה. אפשר להתקשר ל-09-8820511 או לכתוב בוואטסאפ.</p><div class="lead__consent">
             <label class="cta-check">
               <input type="checkbox" id="consent" name="consent_" value="כן" required aria-required="true">
@@ -290,9 +304,7 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
             <span class="err">נא לאשר את מדיניות הפרטיות</span>
           </div>
         </form>
-  <p class="done" role="status">הטופס תקין. זו גרסת תצוגה, ולכן הפרטים לא נשלחו.</p></div></div>
-  <div class="sys" role="region" aria-label="הדמיה של המערכת לפי הבחירה שלכם"><div class="sys__h"><b id="sysT">המערכת שלכם</b><span id="sysN" aria-live="polite">4 מודולים במערכת אחת</span></div>
-    <div class="sys__g"><div class="tile" id="t-sales"><div class="tile__e">מכירות</div><div class="tile__c"><h3>מכירות</h3><svg viewBox="0 0 240 100" preserveAspectRatio="none" role="img" aria-label="תרשים מכירות לדוגמה לפי חודשים"><rect x="3" y="60" width="28" height="38" rx="4" fill="var(--color-petrol-3)"/><rect x="44" y="46" width="28" height="52" rx="4" fill="var(--color-petrol-3)"/><rect x="85" y="53" width="28" height="45" rx="4" fill="var(--color-petrol-3)"/><rect x="126" y="34" width="28" height="64" rx="4" fill="var(--color-petrol-3)"/><rect x="167" y="27" width="28" height="71" rx="4" fill="var(--color-petrol-3)"/><rect x="208" y="6" width="28" height="92" rx="4" fill="var(--color-saffron-2)"/></svg></div></div><div class="tile" id="t-cust"><div class="tile__e">לקוחות</div><div class="tile__c"><h3>לקוחות</h3><ul><li><b>פנייה חדשה</b><span>לחזור היום</span></li><li><b>הצעת מחיר</b><span>נשלחה</span></li><li><b>לקוח קבוע</b><span>הזמין שוב</span></li></ul></div></div><div class="tile" id="t-stock"><div class="tile__e">מלאי</div><div class="tile__c"><h3>מלאי</h3><ul><li><b>מוצר א</b><span class="lv "><i style="width:82%"></i></span></li><li><b>מוצר ב</b><span class="lv "><i style="width:56%"></i></span></li><li><b>מוצר ג</b><span class="lv low"><i style="width:16%"></i></span></li></ul></div></div><div class="tile off" id="t-supp"><div class="tile__e">ספקים</div><div class="tile__c"><h3>ספקים</h3><ul><li><b>הזמנת רכש</b><span>אושרה</span></li><li><b>חומר גלם</b><span>בדרך</span></li><li><b>חשבון ספק</b><span>לתשלום</span></li></ul></div></div><div class="tile" id="t-ship"><div class="tile__e">משלוחים</div><div class="tile__c"><h3>משלוחים</h3><ul><li><b>משלוח ראשון</b><span>נמסר</span></li><li><b>משלוח שני</b><span>אצל הנהג</span></li><li><b>משלוח שלישי</b><span>באריזה</span></li></ul></div></div><div class="tile off" id="t-cost"><div class="tile__e">עלויות</div><div class="tile__c"><h3>עלויות</h3><ul><li><b>חומרים</b><span>לפי הזמנה</span></li><li><b>שעות עבודה</b><span>לפי פרויקט</span></li><li><b>רווח</b><span>מחושב לבד</span></li></ul></div></div></div><p class="sys__n">הדמיה להמחשה בלבד.</p></div></div></section>
+  <p class="done" role="status">הטופס תקין. זו גרסת תצוגה, ולכן הפרטים לא נשלחו.</p></div></div></section>
 
 <section class="rl"><div class="w rl__g"><div><h2>כל עובד רואה רק את מה שהוא צריך</h2><p>אותה הזמנה, ארבעה תפקידים. אתם קובעים מי רואה מה, ומי רשאי לשנות.</p>
   <div class="rl__t" role="group" aria-label="צפייה לפי תפקיד"><button type="button" data-r="o" aria-pressed="true"><b>בעלים</b><span>רואים הכול, כולל רווח</span></button><button type="button" data-r="s" aria-pressed="false"><b>מכירות</b><span>לקוח, מחיר ותשלום</span></button><button type="button" data-r="v" aria-pressed="false"><b>שירות</b><span>אספקה וקריאות פתוחות</span></button><button type="button" data-r="w" aria-pressed="false"><b>מחסן</b><span>מה לארוז, ומאיפה</span></button></div></div>
@@ -444,10 +456,10 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
 
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=f.name_, phone=f.phone_, co=f.company_, ok=true;
+    var name=f.name_, phone=f.phone_, email=f.email_, ok=true;
     ok=bad(name,name.value.trim().length<2)&&ok;
     ok=bad(phone,!okPhone(phone.value.trim()))&&ok;
-    ok=bad(co,co.value.trim().length<2)&&ok;
+    ok=bad(email,!email.value.trim()||!okEmail(email.value.trim()))&&ok;
     var c=f.querySelector('#consent'), cw=c.closest('.lead__consent');
     cw.classList.toggle('bad',!c.checked); ok=c.checked&&ok;
     if(!ok){ var first=f.querySelector('.field.bad input'); (first||c).focus(); return }
@@ -459,8 +471,8 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
     var fd=new FormData();
     fd.append('name',name.value.trim());
     fd.append('phone',phone.value.trim());
-    fd.append('email','');
-    fd.append('note','חברה: '+co.value.trim()+' | סוג עסק: '+((f.querySelector('[name=biz]:checked')||{}).value||'לא צוין')+' | רוצים לנהל: '+(f.getAttribute('data-t')?[].map.call(f.querySelectorAll('.mods [type=checkbox]:checked'),function(x){return x.value}).join(', '):'לא סימנו'));
+    fd.append('email',email.value.trim());
+    var co=f.company_.value.trim(),pk=D.getElementById('pick').getAttribute('data-v')||'';fd.append('note',[co?'שם העסק: '+co:'',pk].filter(Boolean).join(' | '));
     fd.append('lp',LP);
     fd.append('website',f.website.value);
     fd.append('page',location.pathname);
@@ -480,7 +492,7 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
       });
   });
   f.querySelector('#consent').addEventListener('change',function(){ this.closest('.lead__consent').classList.remove('bad') });
-  ['name_','phone_','company_'].forEach(function(n){
+  ['name_','phone_','email_'].forEach(function(n){
     var el=f[n]; el.addEventListener('input',function(){ el.closest('.field').classList.remove('bad') });
   });
 })();
@@ -531,13 +543,14 @@ h2{font-size:clamp(2rem,1.2rem + 2.9vw,3.5rem)}
     x.clearRect(0,0,hw,hh);x.lineWidth=1.5;for(var i=0;i<P.length;i++){var o=P[i];o.y-=o.z*.28;if(o.y<-40){o.y=hh+30;o.x=Math.random()*hw}x.strokeStyle='rgba(160,215,215,'+o.z*.12+')';x.strokeRect(o.x-cx*70*o.z,o.y-cy*46*o.z,o.w*o.z,o.w*o.z*.46)}})();
 })();
 (function(){
-  var D=document,bx=[].slice.call(D.querySelectorAll('.mods [type=checkbox]')),n=D.getElementById('sysN');
+  var D=document,bx=[].slice.call(D.querySelectorAll('.mods [type=checkbox]')),n=D.getElementById('sysN'),T=0;
+  function pick(){var z=D.querySelector('[name=biz]:checked'),m=T?bx.filter(function(b){return b.checked}).map(function(b){return b.value}):[],e=D.getElementById('pick'),v=[z?'סוג עסק: '+z.value:'',m.length?'לנהל: '+m.join(', '):''].filter(Boolean).join(' | ');e.setAttribute('data-v',v);e.hidden=!v;e.textContent=v?'נצרף לפנייה את מה שסימנתם. '+v.replace(' | ','. ')+'.':''}
   function draw(){var c=0;bx.forEach(function(b){D.getElementById('t-'+b.id).classList.toggle('off',!b.checked);c+=b.checked?1:0});
     n.textContent=c?(c===1?'מודול אחד':c+' מודולים')+' במערכת אחת':'בחרו מה לנהל'}
-  bx.forEach(function(b){b.addEventListener('change',function(){D.getElementById('lpForm').setAttribute('data-t','1');draw()})});draw();
+  bx.forEach(function(b){b.addEventListener('change',function(){T=1;draw();pick()})});draw();
   var PRE={'מפעל':['המפעל','sales cust stock supp cost'],'חנות':['החנות','sales cust stock supp'],'שירות ושטח':['עסק השירות','cust sales ship cost'],'יבוא והפצה':['חברת ההפצה','stock supp ship cost'],'משרד':['המשרד','cust sales cost'],'אחר':['העסק','sales cust stock ship']};
   [].forEach.call(D.querySelectorAll('[name=biz]'),function(r){r.addEventListener('change',function(){var p=PRE[r.value];D.getElementById('sysT').textContent='המערכת של '+p[0]+' שלכם';
-    if(!D.getElementById('lpForm').getAttribute('data-t')){bx.forEach(function(b){b.checked=p[1].split(' ').indexOf(b.id)>-1});draw()}})});
+    if(!T){bx.forEach(function(b){b.checked=p[1].split(' ').indexOf(b.id)>-1});draw()}pick()})});
   var rec=D.getElementById('rec'),rb=[].slice.call(D.querySelectorAll('[data-r]')),db=[].slice.call(D.querySelectorAll('[data-d]')),auto=true;
   function role(b){rb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});D.getElementById('recR').textContent='תצוגת '+b.querySelector('b').textContent;
     [].forEach.call(rec.querySelectorAll('[data-w]'),function(d,i){d.style.transitionDelay=i*25+'ms';d.classList.toggle('lock',d.getAttribute('data-w').indexOf(b.getAttribute('data-r'))<0)})}
